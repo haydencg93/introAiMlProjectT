@@ -5,11 +5,11 @@ train,data/archive/Train/Meningioma/images/Tr-me_1057.jpg,Tr-me_1057.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_0108.jpg,Tr-me_0108.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0643.jpg,Tr-me_0643.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0812.jpg,Tr-no_0812.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_0057.jpg,Tr-me_0057.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0057.jpg,Tr-me_0057.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0553.jpg,Tr-me_0553.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(71).jpg,image(71).jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0619.jpg,Tr-me_0619.jpg,Train,Meningioma,1
-train,data/archive/Val/No Tumor/images/Tr-no_0513.jpg,Tr-no_0513.jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/Tr-no_0513.jpg,Tr-no_0513.jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0223.jpg,Tr-me_0223.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1503.jpg,Tr-no_1503.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0283.jpg,Tr-no_0283.jpg,Train,No Tumor,0
@@ -30,7 +30,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_0753.jpg,Tr-me_0753.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_1214.jpg,Tr-me_1214.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0026.jpg,Tr-me_0026.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(126).jpg,image(126).jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-meTr_0007.jpg,Tr-meTr_0007.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-meTr_0007.jpg,Tr-meTr_0007.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0697.jpg,Tr-me_0697.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0235.jpg,Tr-me_0235.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1136.jpg,Tr-me_1136.jpg,Train,Meningioma,1
@@ -48,8 +48,8 @@ train,data/archive/Train/Meningioma/images/Tr-me_0649.jpg,Tr-me_0649.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_1298.jpg,Tr-me_1298.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1011.jpg,Tr-me_1011.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1208.jpg,Tr-me_1208.jpg,Train,Meningioma,1
-train,data/archive/Val/No Tumor/images/image (4).jpg,image (4).jpg,Val,No Tumor,0
-train,data/archive/Val/No Tumor/images/image(5).jpg,image(5).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image (4).jpg,image (4).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(5).jpg,image(5).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0798.jpg,Tr-me_0798.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1113.jpg,Tr-me_1113.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0725.jpg,Tr-no_0725.jpg,Train,No Tumor,0
@@ -58,9 +58,9 @@ train,data/archive/Train/No Tumor/images/Tr-no_1265.jpg,Tr-no_1265.jpg,Train,No 
 train,data/archive/Train/No Tumor/images/image(131).jpg,image(131).jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0220.jpg,Tr-me_0220.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0592.jpg,Tr-no_0592.jpg,Train,No Tumor,0
-train,data/archive/Val/No Tumor/images/image(89).jpg,image(89).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(89).jpg,image(89).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0585.jpg,Tr-me_0585.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/m1(31).jpg,m1(31).jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/m1(31).jpg,m1(31).jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0502.jpg,Tr-me_0502.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0795.jpg,Tr-no_0795.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0936.jpg,Tr-me_0936.jpg,Train,Meningioma,1
@@ -75,7 +75,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_1189.jpg,Tr-me_1189.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_0092.jpg,Tr-me_0092.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0845.jpg,Tr-me_0845.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0061.jpg,Tr-no_0061.jpg,Train,No Tumor,0
-train,data/archive/Val/No Tumor/images/image(254).jpg,image(254).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(254).jpg,image(254).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/m1(3).jpg,m1(3).jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0232.jpg,Tr-me_0232.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(138).jpg,m1(138).jpg,Train,Meningioma,1
@@ -85,7 +85,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_0120.jpg,Tr-me_0120.jpg,Train,M
 train,data/archive/Train/Meningioma/images/m1(64).jpg,m1(64).jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1346.jpg,Tr-no_1346.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/image(38).jpg,image(38).jpg,Train,No Tumor,0
-train,data/archive/Val/No Tumor/images/image (7).jpg,image (7).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image (7).jpg,image (7).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0866.jpg,Tr-me_0866.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0748.jpg,Tr-me_0748.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-meTr_0009.jpg,Tr-meTr_0009.jpg,Train,Meningioma,1
@@ -110,7 +110,7 @@ train,data/archive/Train/No Tumor/images/image(4).jpg,image(4).jpg,Train,No Tumo
 train,data/archive/Train/Meningioma/images/Tr-me_0734.jpg,Tr-me_0734.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0153.jpg,Tr-me_0153.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(197).jpg,image(197).jpg,Train,No Tumor,0
-train,data/archive/Val/No Tumor/images/Tr-no_0539.jpg,Tr-no_0539.jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/Tr-no_0539.jpg,Tr-no_0539.jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/m1(20).jpg,m1(20).jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1243.jpg,Tr-me_1243.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0568.jpg,Tr-me_0568.jpg,Train,Meningioma,1
@@ -149,7 +149,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_0896.jpg,Tr-me_0896.jpg,Train,M
 train,data/archive/Train/No Tumor/images/Tr-no_0690.jpg,Tr-no_0690.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0371.jpg,Tr-me_0371.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(270).jpg,image(270).jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_1235.jpg,Tr-me_1235.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1235.jpg,Tr-me_1235.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0604.jpg,Tr-no_0604.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0337.jpg,Tr-me_0337.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0298.jpg,Tr-no_0298.jpg,Train,No Tumor,0
@@ -166,7 +166,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_1227.jpg,Tr-me_1227.jpg,Train,M
 train,data/archive/Train/Meningioma/images/m1(122).jpg,m1(122).jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(43).jpg,m1(43).jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1192.jpg,Tr-me_1192.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_1308.jpg,Tr-me_1308.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1308.jpg,Tr-me_1308.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/image (52).jpg,image (52).jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_1161.jpg,Tr-me_1161.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0276.jpg,Tr-no_0276.jpg,Train,No Tumor,0
@@ -186,7 +186,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_0947.jpg,Tr-me_0947.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_1045.jpg,Tr-me_1045.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(260).jpg,image(260).jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0068.jpg,Tr-me_0068.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/m1(70).jpg,m1(70).jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/m1(70).jpg,m1(70).jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0309.jpg,Tr-no_0309.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0219.jpg,Tr-me_0219.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0286.jpg,Tr-no_0286.jpg,Train,No Tumor,0
@@ -196,13 +196,13 @@ train,data/archive/Train/Meningioma/images/Tr-me_0468.jpg,Tr-me_0468.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_0465.jpg,Tr-me_0465.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0893.jpg,Tr-me_0893.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(194).jpg,m1(194).jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/m1(187).jpg,m1(187).jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/m1(187).jpg,m1(187).jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1041.jpg,Tr-me_1041.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0215.jpg,Tr-no_0215.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_1160.jpg,Tr-me_1160.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0149.jpg,Tr-me_0149.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(107).jpg,image(107).jpg,Train,No Tumor,0
-train,data/archive/Val/No Tumor/images/image(147).jpg,image(147).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(147).jpg,image(147).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/m1(44).jpg,m1(44).jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1115.jpg,Tr-me_1115.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(23).jpg,m1(23).jpg,Train,Meningioma,1
@@ -232,8 +232,8 @@ train,data/archive/Train/No Tumor/images/Tr-no_0910.jpg,Tr-no_0910.jpg,Train,No 
 train,data/archive/Train/No Tumor/images/Tr-no_1012.jpg,Tr-no_1012.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0016.jpg,Tr-no_0016.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0757.jpg,Tr-me_0757.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_0162.jpg,Tr-me_0162.jpg,Val,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_1120.jpg,Tr-me_1120.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0162.jpg,Tr-me_0162.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1120.jpg,Tr-me_1120.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0815.jpg,Tr-me_0815.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0794.jpg,Tr-me_0794.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0511.jpg,Tr-me_0511.jpg,Train,Meningioma,1
@@ -249,10 +249,10 @@ train,data/archive/Train/Meningioma/images/Tr-me_0489.jpg,Tr-me_0489.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_0433.jpg,Tr-me_0433.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1088.jpg,Tr-me_1088.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0431.jpg,Tr-no_0431.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_1096.jpg,Tr-me_1096.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1096.jpg,Tr-me_1096.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0580.jpg,Tr-me_0580.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0510.jpg,Tr-no_0510.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_1226.jpg,Tr-me_1226.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1226.jpg,Tr-me_1226.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1554.jpg,Tr-no_1554.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_1213.jpg,Tr-no_1213.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0374.jpg,Tr-me_0374.jpg,Train,Meningioma,1
@@ -265,8 +265,8 @@ train,data/archive/Train/Meningioma/images/Tr-me_0849.jpg,Tr-me_0849.jpg,Train,M
 train,data/archive/Train/No Tumor/images/Tr-no_1076.jpg,Tr-no_1076.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0874.jpg,Tr-me_0874.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0768.jpg,Tr-me_0768.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_1091.jpg,Tr-me_1091.jpg,Val,Meningioma,1
-train,data/archive/Val/No Tumor/images/Tr-no_0644.jpg,Tr-no_0644.jpg,Val,No Tumor,0
+train,data/archive/Train/Meningioma/images/Tr-me_1091.jpg,Tr-me_1091.jpg,Val,Meningioma,1
+train,data/archive/Train/No Tumor/images/Tr-no_0644.jpg,Tr-no_0644.jpg,Val,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0674.jpg,Tr-no_0674.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/image(170).jpg,image(170).jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_1197.jpg,Tr-no_1197.jpg,Train,No Tumor,0
@@ -308,7 +308,7 @@ train,data/archive/Train/No Tumor/images/Tr-no_0716.jpg,Tr-no_0716.jpg,Train,No 
 train,data/archive/Train/No Tumor/images/Tr-no_0575.jpg,Tr-no_0575.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0243.jpg,Tr-no_0243.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0992.jpg,Tr-me_0992.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_0339.jpg,Tr-me_0339.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0339.jpg,Tr-me_0339.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0759.jpg,Tr-no_0759.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0804.jpg,Tr-no_0804.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0231.jpg,Tr-me_0231.jpg,Train,Meningioma,1
@@ -320,7 +320,7 @@ train,data/archive/Train/No Tumor/images/Tr-no_1311.jpg,Tr-no_1311.jpg,Train,No 
 train,data/archive/Train/Meningioma/images/Tr-me_0913.jpg,Tr-me_0913.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0987.jpg,Tr-me_0987.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0011.jpg,Tr-me_0011.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_0062.jpg,Tr-me_0062.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0062.jpg,Tr-me_0062.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0338.jpg,Tr-me_0338.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1171.jpg,Tr-no_1171.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0132.jpg,Tr-me_0132.jpg,Train,Meningioma,1
@@ -336,8 +336,8 @@ train,data/archive/Train/Meningioma/images/Tr-me_0474.jpg,Tr-me_0474.jpg,Train,M
 train,data/archive/Train/No Tumor/images/Tr-no_0499.jpg,Tr-no_0499.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0165.jpg,Tr-no_0165.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0741.jpg,Tr-me_0741.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-meTr_0004.jpg,Tr-meTr_0004.jpg,Val,Meningioma,1
-train,data/archive/Val/No Tumor/images/Tr-no_0483.jpg,Tr-no_0483.jpg,Val,No Tumor,0
+train,data/archive/Train/Meningioma/images/Tr-meTr_0004.jpg,Tr-meTr_0004.jpg,Val,Meningioma,1
+train,data/archive/Train/No Tumor/images/Tr-no_0483.jpg,Tr-no_0483.jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0646.jpg,Tr-me_0646.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1316.jpg,Tr-no_1316.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0638.jpg,Tr-me_0638.jpg,Train,Meningioma,1
@@ -346,13 +346,13 @@ train,data/archive/Train/Meningioma/images/Tr-me_0603.jpg,Tr-me_0603.jpg,Train,M
 train,data/archive/Train/Meningioma/images/m1(41).jpg,m1(41).jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0424.jpg,Tr-me_0424.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0654.jpg,Tr-no_0654.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_0091.jpg,Tr-me_0091.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0091.jpg,Tr-me_0091.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1090.jpg,Tr-me_1090.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1200.jpg,Tr-no_1200.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_0379.jpg,Tr-me_0379.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0379.jpg,Tr-me_0379.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0436.jpg,Tr-no_0436.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0036.jpg,Tr-me_0036.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_1139.jpg,Tr-me_1139.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1139.jpg,Tr-me_1139.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(121).jpg,m1(121).jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1193.jpg,Tr-no_1193.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_1547.jpg,Tr-no_1547.jpg,Train,No Tumor,0
@@ -373,7 +373,7 @@ train,data/archive/Train/No Tumor/images/image(13).jpg,image(13).jpg,Train,No Tu
 train,data/archive/Train/Meningioma/images/Tr-me_0510.jpg,Tr-me_0510.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1127.jpg,Tr-me_1127.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0364.jpg,Tr-me_0364.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_0018.jpg,Tr-me_0018.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0018.jpg,Tr-me_0018.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0376.jpg,Tr-me_0376.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0031.jpg,Tr-no_0031.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/image(309).jpg,image(309).jpg,Train,No Tumor,0
@@ -390,7 +390,7 @@ train,data/archive/Train/No Tumor/images/Tr-no_1318.jpg,Tr-no_1318.jpg,Train,No 
 train,data/archive/Train/No Tumor/images/Tr-no_1312.jpg,Tr-no_1312.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0236.jpg,Tr-me_0236.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0513.jpg,Tr-me_0513.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_0427.jpg,Tr-me_0427.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0427.jpg,Tr-me_0427.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(116).jpg,image(116).jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0569.jpg,Tr-no_0569.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0450.jpg,Tr-no_0450.jpg,Train,No Tumor,0
@@ -403,7 +403,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_0107.jpg,Tr-me_0107.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_0543.jpg,Tr-me_0543.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0474.jpg,Tr-no_0474.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0438.jpg,Tr-no_0438.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_1219.jpg,Tr-me_1219.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1219.jpg,Tr-me_1219.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0023.jpg,Tr-no_0023.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/image (49).jpg,image (49).jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/m1(183).jpg,m1(183).jpg,Train,Meningioma,1
@@ -417,15 +417,15 @@ train,data/archive/Train/Meningioma/images/Tr-me_0639.jpg,Tr-me_0639.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_0428.jpg,Tr-me_0428.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1006.jpg,Tr-me_1006.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0657.jpg,Tr-me_0657.jpg,Train,Meningioma,1
-train,data/archive/Val/No Tumor/images/image(65).jpg,image(65).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(65).jpg,image(65).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_1257.jpg,Tr-me_1257.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1531.jpg,Tr-no_1531.jpg,Train,No Tumor,0
-train,data/archive/Val/No Tumor/images/Tr-no_0178.jpg,Tr-no_0178.jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/Tr-no_0178.jpg,Tr-no_0178.jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_1102.jpg,Tr-me_1102.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0885.jpg,Tr-me_0885.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0436.jpg,Tr-me_0436.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0719.jpg,Tr-me_0719.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/m1(196).jpg,m1(196).jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/m1(196).jpg,m1(196).jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(148).jpg,m1(148).jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(48).jpg,m1(48).jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0403.jpg,Tr-no_0403.jpg,Train,No Tumor,0
@@ -437,7 +437,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_0653.jpg,Tr-me_0653.jpg,Train,M
 train,data/archive/Train/No Tumor/images/image(120).jpg,image(120).jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0477.jpg,Tr-me_0477.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1063.jpg,Tr-no_1063.jpg,Train,No Tumor,0
-train,data/archive/Val/No Tumor/images/image(3).jpg,image(3).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(3).jpg,image(3).jpg,Val,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_1522.jpg,Tr-no_1522.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0419.jpg,Tr-me_0419.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(152).jpg,m1(152).jpg,Train,Meningioma,1
@@ -489,7 +489,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_1138.jpg,Tr-me_1138.jpg,Train,M
 train,data/archive/Train/No Tumor/images/Tr-no_1427.jpg,Tr-no_1427.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0660.jpg,Tr-me_0660.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1041.jpg,Tr-no_1041.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_1198.jpg,Tr-me_1198.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1198.jpg,Tr-me_1198.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1261.jpg,Tr-me_1261.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0840.jpg,Tr-me_0840.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0339.jpg,Tr-no_0339.jpg,Train,No Tumor,0
@@ -500,7 +500,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_1039.jpg,Tr-me_1039.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_0904.jpg,Tr-me_0904.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0578.jpg,Tr-me_0578.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1315.jpg,Tr-no_1315.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_0488.jpg,Tr-me_0488.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0488.jpg,Tr-me_0488.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0541.jpg,Tr-me_0541.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0501.jpg,Tr-no_0501.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_1188.jpg,Tr-no_1188.jpg,Train,No Tumor,0
@@ -564,7 +564,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_0217.jpg,Tr-me_0217.jpg,Train,M
 train,data/archive/Train/No Tumor/images/image (41).jpg,image (41).jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_1045.jpg,Tr-no_1045.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0682.jpg,Tr-me_0682.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_1301.jpg,Tr-me_1301.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1301.jpg,Tr-me_1301.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1378.jpg,Tr-no_1378.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_1005.jpg,Tr-me_1005.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1564.jpg,Tr-no_1564.jpg,Train,No Tumor,0
@@ -574,7 +574,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_1238.jpg,Tr-me_1238.jpg,Train,M
 train,data/archive/Train/No Tumor/images/image(227).jpg,image(227).jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0527.jpg,Tr-me_0527.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1032.jpg,Tr-no_1032.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_1159.jpg,Tr-me_1159.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1159.jpg,Tr-me_1159.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1463.jpg,Tr-no_1463.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_1020.jpg,Tr-me_1020.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0862.jpg,Tr-me_0862.jpg,Train,Meningioma,1
@@ -646,10 +646,10 @@ train,data/archive/Train/Meningioma/images/Tr-me_0740.jpg,Tr-me_0740.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_1182.jpg,Tr-me_1182.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/4.jpg,4.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/image (57).jpg,image (57).jpg,Train,No Tumor,0
-train,data/archive/Val/No Tumor/images/image(17).jpg,image(17).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(17).jpg,image(17).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_1083.jpg,Tr-me_1083.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0076.jpg,Tr-me_0076.jpg,Train,Meningioma,1
-train,data/archive/Val/No Tumor/images/image(222).jpg,image(222).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(222).jpg,image(222).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0588.jpg,Tr-me_0588.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0373.jpg,Tr-me_0373.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0863.jpg,Tr-me_0863.jpg,Train,Meningioma,1
@@ -678,16 +678,16 @@ train,data/archive/Train/Meningioma/images/Tr-me_0629.jpg,Tr-me_0629.jpg,Train,M
 train,data/archive/Train/No Tumor/images/Tr-no_0775.jpg,Tr-no_0775.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0793.jpg,Tr-me_0793.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0685.jpg,Tr-me_0685.jpg,Train,Meningioma,1
-train,data/archive/Val/No Tumor/images/image (32).jpg,image (32).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image (32).jpg,image (32).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0571.jpg,Tr-me_0571.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(188).jpg,m1(188).jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0606.jpg,Tr-me_0606.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_1295.jpg,Tr-me_1295.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1295.jpg,Tr-me_1295.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1042.jpg,Tr-me_1042.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1102.jpg,Tr-no_1102.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0718.jpg,Tr-me_0718.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0509.jpg,Tr-me_0509.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_1256.jpg,Tr-me_1256.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_1256.jpg,Tr-me_1256.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0530.jpg,Tr-no_0530.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0863.jpg,Tr-no_0863.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/image(301).jpg,image(301).jpg,Train,No Tumor,0
@@ -716,7 +716,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_0940.jpg,Tr-me_0940.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_0099.jpg,Tr-me_0099.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0032.jpg,Tr-me_0032.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0782.jpg,Tr-me_0782.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_0164.jpg,Tr-me_0164.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0164.jpg,Tr-me_0164.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0813.jpg,Tr-me_0813.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0183.jpg,Tr-me_0183.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(171).jpg,m1(171).jpg,Train,Meningioma,1
@@ -726,8 +726,8 @@ train,data/archive/Train/No Tumor/images/Tr-no_1324.jpg,Tr-no_1324.jpg,Train,No 
 train,data/archive/Train/Meningioma/images/Tr-me_0069.jpg,Tr-me_0069.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0601.jpg,Tr-no_0601.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0493.jpg,Tr-no_0493.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/m1(178).jpg,m1(178).jpg,Val,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_0118.jpg,Tr-me_0118.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/m1(178).jpg,m1(178).jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0118.jpg,Tr-me_0118.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0481.jpg,Tr-me_0481.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0471.jpg,Tr-me_0471.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0420.jpg,Tr-me_0420.jpg,Train,Meningioma,1
@@ -741,7 +741,7 @@ train,data/archive/Train/No Tumor/images/image(185).jpg,image(185).jpg,Train,No 
 train,data/archive/Train/Meningioma/images/Tr-me_1177.jpg,Tr-me_1177.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0802.jpg,Tr-no_0802.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0973.jpg,Tr-no_0973.jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/m1(46).jpg,m1(46).jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/m1(46).jpg,m1(46).jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0556.jpg,Tr-me_0556.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0051.jpg,Tr-no_0051.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0902.jpg,Tr-no_0902.jpg,Train,No Tumor,0
@@ -749,11 +749,11 @@ train,data/archive/Train/Meningioma/images/Tr-me_0494.jpg,Tr-me_0494.jpg,Train,M
 train,data/archive/Train/Meningioma/images/Tr-me_1074.jpg,Tr-me_1074.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0580.jpg,Tr-no_0580.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_1114.jpg,Tr-me_1114.jpg,Train,Meningioma,1
-train,data/archive/Val/No Tumor/images/image(55).jpg,image(55).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(55).jpg,image(55).jpg,Val,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0318.jpg,Tr-no_0318.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0806.jpg,Tr-no_0806.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0787.jpg,Tr-no_0787.jpg,Train,No Tumor,0
-train,data/archive/Val/No Tumor/images/Tr-no_0444.jpg,Tr-no_0444.jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/Tr-no_0444.jpg,Tr-no_0444.jpg,Val,No Tumor,0
 train,data/archive/Train/No Tumor/images/image (58).jpg,image (58).jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/m1(69).jpg,m1(69).jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/m1(132).jpg,m1(132).jpg,Train,Meningioma,1
@@ -769,7 +769,7 @@ train,data/archive/Train/Meningioma/images/m1(117).jpg,m1(117).jpg,Train,Meningi
 train,data/archive/Train/No Tumor/images/image (12).jpg,image (12).jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0165.jpg,Tr-me_0165.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0224.jpg,Tr-me_0224.jpg,Train,Meningioma,1
-train,data/archive/Val/No Tumor/images/image(68).jpg,image(68).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(68).jpg,image(68).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0825.jpg,Tr-me_0825.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0700.jpg,Tr-me_0700.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1209.jpg,Tr-me_1209.jpg,Train,Meningioma,1
@@ -823,7 +823,7 @@ train,data/archive/Train/Meningioma/images/Tr-me_0542.jpg,Tr-me_0542.jpg,Train,M
 train,data/archive/Train/No Tumor/images/Tr-no_0480.jpg,Tr-no_0480.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0218.jpg,Tr-no_0218.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_1092.jpg,Tr-me_1092.jpg,Train,Meningioma,1
-train,data/archive/Val/No Tumor/images/image(226).jpg,image(226).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(226).jpg,image(226).jpg,Val,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_1517.jpg,Tr-no_1517.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/m1(191).jpg,m1(191).jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0609.jpg,Tr-me_0609.jpg,Train,Meningioma,1
@@ -847,9 +847,9 @@ train,data/archive/Train/No Tumor/images/Tr-no_0570.jpg,Tr-no_0570.jpg,Train,No 
 train,data/archive/Train/No Tumor/images/Tr-no_0170.jpg,Tr-no_0170.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0451.jpg,Tr-me_0451.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0711.jpg,Tr-me_0711.jpg,Train,Meningioma,1
-train,data/archive/Val/Meningioma/images/Tr-me_0012.jpg,Tr-me_0012.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0012.jpg,Tr-me_0012.jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0013.jpg,Tr-no_0013.jpg,Train,No Tumor,0
-train,data/archive/Val/No Tumor/images/image (9).jpg,image (9).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image (9).jpg,image (9).jpg,Val,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_1413.jpg,Tr-no_1413.jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0995.jpg,Tr-me_0995.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(19).jpg,image(19).jpg,Train,No Tumor,0
@@ -862,9 +862,9 @@ train,data/archive/Train/No Tumor/images/image (63).jpg,image (63).jpg,Train,No 
 train,data/archive/Train/Meningioma/images/m1(107).jpg,m1(107).jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_1414.jpg,Tr-no_1414.jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/image(243).jpg,image(243).jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/Tr-me_0463.jpg,Tr-me_0463.jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/Tr-me_0463.jpg,Tr-me_0463.jpg,Val,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0765.jpg,Tr-me_0765.jpg,Train,Meningioma,1
-train,data/archive/Val/No Tumor/images/image(162).jpg,image(162).jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/image(162).jpg,image(162).jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0837.jpg,Tr-me_0837.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0900.jpg,Tr-me_0900.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/Tr-no_0355.jpg,Tr-no_0355.jpg,Train,No Tumor,0
@@ -887,313 +887,313 @@ train,data/archive/Train/No Tumor/images/Tr-no_1280.jpg,Tr-no_1280.jpg,Train,No 
 train,data/archive/Train/Meningioma/images/Tr-me_0759.jpg,Tr-me_0759.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_1023.jpg,Tr-me_1023.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(299).jpg,image(299).jpg,Train,No Tumor,0
-train,data/archive/Val/Meningioma/images/m1(58).jpg,m1(58).jpg,Val,Meningioma,1
+train,data/archive/Train/Meningioma/images/m1(58).jpg,m1(58).jpg,Val,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(83).jpg,image(83).jpg,Train,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0193.jpg,Tr-me_0193.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0185.jpg,Tr-me_0185.jpg,Train,Meningioma,1
-train,data/archive/Val/No Tumor/images/Tr-no_0434.jpg,Tr-no_0434.jpg,Val,No Tumor,0
+train,data/archive/Train/No Tumor/images/Tr-no_0434.jpg,Tr-no_0434.jpg,Val,No Tumor,0
 train,data/archive/Train/Meningioma/images/Tr-me_0696.jpg,Tr-me_0696.jpg,Train,Meningioma,1
 train,data/archive/Train/Meningioma/images/Tr-me_0754.jpg,Tr-me_0754.jpg,Train,Meningioma,1
 train,data/archive/Train/No Tumor/images/image(286).jpg,image(286).jpg,Train,No Tumor,0
 train,data/archive/Train/No Tumor/images/Tr-no_0985.jpg,Tr-no_0985.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0958.jpg,Tr-me_0958.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0749.jpg,Tr-me_0749.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0518.jpg,Tr-me_0518.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0921.jpg,Tr-no_0921.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0515.jpg,Tr-no_0515.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0185.jpg,Tr-no_0185.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0638.jpg,Tr-no_0638.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0958.jpg,Tr-me_0958.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0749.jpg,Tr-me_0749.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0518.jpg,Tr-me_0518.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0921.jpg,Tr-no_0921.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0515.jpg,Tr-no_0515.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0185.jpg,Tr-no_0185.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0638.jpg,Tr-no_0638.jpg,Train,No Tumor,0
 validation,data/archive/Val/Meningioma/images/Tr-me_1250.jpg,Tr-me_1250.jpg,Val,Meningioma,1
 validation,data/archive/Val/No Tumor/images/image(248).jpg,image(248).jpg,Val,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0710.jpg,Tr-me_0710.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0354.jpg,Tr-me_0354.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0285.jpg,Tr-no_0285.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image(298).jpg,image(298).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0372.jpg,Tr-me_0372.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0975.jpg,Tr-me_0975.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0437.jpg,Tr-me_0437.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1191.jpg,Tr-no_1191.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_1304.jpg,Tr-no_1304.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0347.jpg,Tr-me_0347.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1087.jpg,Tr-no_1087.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/7.jpg,7.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_1003.jpg,Tr-no_1003.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1027.jpg,Tr-me_1027.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0633.jpg,Tr-no_0633.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0778.jpg,Tr-no_0778.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/m1(30).jpg,m1(30).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0952.jpg,Tr-me_0952.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(264).jpg,image(264).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/m1(119).jpg,m1(119).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1014.jpg,Tr-me_1014.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0380.jpg,Tr-me_0380.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(262).jpg,image(262).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0616.jpg,Tr-me_0616.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1077.jpg,Tr-me_1077.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0584.jpg,Tr-me_0584.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0035.jpg,Tr-me_0035.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0679.jpg,Tr-no_0679.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0253.jpg,Tr-me_0253.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0138.jpg,Tr-me_0138.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(8).jpg,m1(8).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0521.jpg,Tr-me_0521.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0457.jpg,Tr-me_0457.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0366.jpg,Tr-no_0366.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0040.jpg,Tr-me_0040.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0614.jpg,Tr-no_0614.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0712.jpg,Tr-no_0712.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0100.jpg,Tr-me_0100.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0450.jpg,Tr-me_0450.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1262.jpg,Tr-me_1262.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0856.jpg,Tr-no_0856.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0631.jpg,Tr-no_0631.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_1243.jpg,Tr-no_1243.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0440.jpg,Tr-no_0440.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0964.jpg,Tr-me_0964.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1442.jpg,Tr-no_1442.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image(50).jpg,image(50).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1093.jpg,Tr-me_1093.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(53).jpg,m1(53).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1017.jpg,Tr-me_1017.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1198.jpg,Tr-no_1198.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0086.jpg,Tr-me_0086.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1254.jpg,Tr-me_1254.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(163).jpg,m1(163).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0710.jpg,Tr-me_0710.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0354.jpg,Tr-me_0354.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0285.jpg,Tr-no_0285.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image(298).jpg,image(298).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0372.jpg,Tr-me_0372.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0975.jpg,Tr-me_0975.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0437.jpg,Tr-me_0437.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1191.jpg,Tr-no_1191.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_1304.jpg,Tr-no_1304.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0347.jpg,Tr-me_0347.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1087.jpg,Tr-no_1087.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/7.jpg,7.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_1003.jpg,Tr-no_1003.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1027.jpg,Tr-me_1027.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0633.jpg,Tr-no_0633.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0778.jpg,Tr-no_0778.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/m1(30).jpg,m1(30).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0952.jpg,Tr-me_0952.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(264).jpg,image(264).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/m1(119).jpg,m1(119).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1014.jpg,Tr-me_1014.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0380.jpg,Tr-me_0380.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(262).jpg,image(262).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0616.jpg,Tr-me_0616.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1077.jpg,Tr-me_1077.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0584.jpg,Tr-me_0584.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0035.jpg,Tr-me_0035.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0679.jpg,Tr-no_0679.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0253.jpg,Tr-me_0253.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0138.jpg,Tr-me_0138.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(8).jpg,m1(8).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0521.jpg,Tr-me_0521.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0457.jpg,Tr-me_0457.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0366.jpg,Tr-no_0366.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0040.jpg,Tr-me_0040.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0614.jpg,Tr-no_0614.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0712.jpg,Tr-no_0712.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0100.jpg,Tr-me_0100.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0450.jpg,Tr-me_0450.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1262.jpg,Tr-me_1262.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0856.jpg,Tr-no_0856.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0631.jpg,Tr-no_0631.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_1243.jpg,Tr-no_1243.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0440.jpg,Tr-no_0440.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0964.jpg,Tr-me_0964.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1442.jpg,Tr-no_1442.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image(50).jpg,image(50).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1093.jpg,Tr-me_1093.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(53).jpg,m1(53).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1017.jpg,Tr-me_1017.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1198.jpg,Tr-no_1198.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0086.jpg,Tr-me_0086.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1254.jpg,Tr-me_1254.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(163).jpg,m1(163).jpg,Train,Meningioma,1
 validation,data/archive/Val/Meningioma/images/m1(65).jpg,m1(65).jpg,Val,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0752.jpg,Tr-no_0752.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/m1(67).jpg,m1(67).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1134.jpg,Tr-me_1134.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1302.jpg,Tr-me_1302.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1029.jpg,Tr-me_1029.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(18).jpg,m1(18).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1255.jpg,Tr-me_1255.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0503.jpg,Tr-me_0503.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0891.jpg,Tr-me_0891.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0472.jpg,Tr-me_0472.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(284).jpg,image(284).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1058.jpg,Tr-me_1058.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1009.jpg,Tr-me_1009.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0442.jpg,Tr-no_0442.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_1423.jpg,Tr-no_1423.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1044.jpg,Tr-me_1044.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(7).jpg,m1(7).jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0642.jpg,Tr-no_0642.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0826.jpg,Tr-me_0826.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0706.jpg,Tr-me_0706.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0588.jpg,Tr-no_0588.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0795.jpg,Tr-me_0795.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0670.jpg,Tr-me_0670.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(199).jpg,m1(199).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0505.jpg,Tr-me_0505.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(163).jpg,image(163).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0475.jpg,Tr-me_0475.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0752.jpg,Tr-no_0752.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/m1(67).jpg,m1(67).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1134.jpg,Tr-me_1134.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1302.jpg,Tr-me_1302.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1029.jpg,Tr-me_1029.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(18).jpg,m1(18).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1255.jpg,Tr-me_1255.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0503.jpg,Tr-me_0503.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0891.jpg,Tr-me_0891.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0472.jpg,Tr-me_0472.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(284).jpg,image(284).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1058.jpg,Tr-me_1058.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1009.jpg,Tr-me_1009.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0442.jpg,Tr-no_0442.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_1423.jpg,Tr-no_1423.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1044.jpg,Tr-me_1044.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(7).jpg,m1(7).jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0642.jpg,Tr-no_0642.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0826.jpg,Tr-me_0826.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0706.jpg,Tr-me_0706.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0588.jpg,Tr-no_0588.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0795.jpg,Tr-me_0795.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0670.jpg,Tr-me_0670.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(199).jpg,m1(199).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0505.jpg,Tr-me_0505.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(163).jpg,image(163).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0475.jpg,Tr-me_0475.jpg,Train,Meningioma,1
 validation,data/archive/Val/No Tumor/images/image (6).jpg,image (6).jpg,Val,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1212.jpg,Tr-me_1212.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(290).jpg,image(290).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image(84).jpg,image(84).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1079.jpg,Tr-me_1079.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0435.jpg,Tr-me_0435.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1239.jpg,Tr-me_1239.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0573.jpg,Tr-me_0573.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1021.jpg,Tr-me_1021.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1194.jpg,Tr-no_1194.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image (53).jpg,image (53).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_1015.jpg,Tr-no_1015.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/m1(177).jpg,m1(177).jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1165.jpg,Tr-no_1165.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0472.jpg,Tr-no_0472.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/m1(57).jpg,m1(57).jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0531.jpg,Tr-no_0531.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1111.jpg,Tr-me_1111.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(142).jpg,image(142).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_1136.jpg,Tr-no_1136.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0448.jpg,Tr-me_0448.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0419.jpg,Tr-no_0419.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1063.jpg,Tr-me_1063.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0520.jpg,Tr-me_0520.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0460.jpg,Tr-me_0460.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0507.jpg,Tr-me_0507.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0560.jpg,Tr-me_0560.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0848.jpg,Tr-me_0848.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(159).jpg,image(159).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0200.jpg,Tr-me_0200.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0331.jpg,Tr-no_0331.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image(136).jpg,image(136).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_1225.jpg,Tr-no_1225.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0616.jpg,Tr-no_0616.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0716.jpg,Tr-me_0716.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(130).jpg,image(130).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0131.jpg,Tr-me_0131.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0442.jpg,Tr-me_0442.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0924.jpg,Tr-me_0924.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1042.jpg,Tr-no_1042.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0677.jpg,Tr-me_0677.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(51).jpg,image(51).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0519.jpg,Tr-me_0519.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1212.jpg,Tr-me_1212.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(290).jpg,image(290).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image(84).jpg,image(84).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1079.jpg,Tr-me_1079.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0435.jpg,Tr-me_0435.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1239.jpg,Tr-me_1239.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0573.jpg,Tr-me_0573.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1021.jpg,Tr-me_1021.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1194.jpg,Tr-no_1194.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image (53).jpg,image (53).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_1015.jpg,Tr-no_1015.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/m1(177).jpg,m1(177).jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1165.jpg,Tr-no_1165.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0472.jpg,Tr-no_0472.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/m1(57).jpg,m1(57).jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0531.jpg,Tr-no_0531.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1111.jpg,Tr-me_1111.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(142).jpg,image(142).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_1136.jpg,Tr-no_1136.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0448.jpg,Tr-me_0448.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0419.jpg,Tr-no_0419.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1063.jpg,Tr-me_1063.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0520.jpg,Tr-me_0520.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0460.jpg,Tr-me_0460.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0507.jpg,Tr-me_0507.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0560.jpg,Tr-me_0560.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0848.jpg,Tr-me_0848.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(159).jpg,image(159).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0200.jpg,Tr-me_0200.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0331.jpg,Tr-no_0331.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image(136).jpg,image(136).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_1225.jpg,Tr-no_1225.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0616.jpg,Tr-no_0616.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0716.jpg,Tr-me_0716.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(130).jpg,image(130).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0131.jpg,Tr-me_0131.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0442.jpg,Tr-me_0442.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0924.jpg,Tr-me_0924.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1042.jpg,Tr-no_1042.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0677.jpg,Tr-me_0677.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(51).jpg,image(51).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0519.jpg,Tr-me_0519.jpg,Train,Meningioma,1
 validation,data/archive/Val/No Tumor/images/Tr-no_0520.jpg,Tr-no_0520.jpg,Val,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0444.jpg,Tr-me_0444.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0536.jpg,Tr-me_0536.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0444.jpg,Tr-me_0444.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0536.jpg,Tr-me_0536.jpg,Train,Meningioma,1
 validation,data/archive/Val/No Tumor/images/image(96).jpg,image(96).jpg,Val,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0953.jpg,Tr-me_0953.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0059.jpg,Tr-no_0059.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0770.jpg,Tr-me_0770.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1258.jpg,Tr-me_1258.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(40).jpg,m1(40).jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0832.jpg,Tr-no_0832.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0848.jpg,Tr-no_0848.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0994.jpg,Tr-me_0994.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0611.jpg,Tr-me_0611.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0179.jpg,Tr-me_0179.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0300.jpg,Tr-no_0300.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1010.jpg,Tr-me_1010.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0488.jpg,Tr-no_0488.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/m1(27).jpg,m1(27).jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0156.jpg,Tr-no_0156.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image(90).jpg,image(90).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0053.jpg,Tr-me_0053.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(60).jpg,m1(60).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0951.jpg,Tr-me_0951.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(193).jpg,m1(193).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0953.jpg,Tr-me_0953.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0059.jpg,Tr-no_0059.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0770.jpg,Tr-me_0770.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1258.jpg,Tr-me_1258.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(40).jpg,m1(40).jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0832.jpg,Tr-no_0832.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0848.jpg,Tr-no_0848.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0994.jpg,Tr-me_0994.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0611.jpg,Tr-me_0611.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0179.jpg,Tr-me_0179.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0300.jpg,Tr-no_0300.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1010.jpg,Tr-me_1010.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0488.jpg,Tr-no_0488.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/m1(27).jpg,m1(27).jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0156.jpg,Tr-no_0156.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image(90).jpg,image(90).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0053.jpg,Tr-me_0053.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(60).jpg,m1(60).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0951.jpg,Tr-me_0951.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(193).jpg,m1(193).jpg,Train,Meningioma,1
 validation,data/archive/Val/No Tumor/images/image(269).jpg,image(269).jpg,Val,No Tumor,0
 validation,data/archive/Val/No Tumor/images/Tr-no_0492.jpg,Tr-no_0492.jpg,Val,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0240.jpg,Tr-me_0240.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0567.jpg,Tr-me_0567.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0887.jpg,Tr-me_0887.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0269.jpg,Tr-no_0269.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1022.jpg,Tr-me_1022.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1168.jpg,Tr-me_1168.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0483.jpg,Tr-me_0483.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(213).jpg,image(213).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image(92).jpg,image(92).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/m1(169).jpg,m1(169).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0688.jpg,Tr-me_0688.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(51).jpg,m1(51).jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0423.jpg,Tr-no_0423.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1146.jpg,Tr-me_1146.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0952.jpg,Tr-no_0952.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0021.jpg,Tr-me_0021.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1008.jpg,Tr-me_1008.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0078.jpg,Tr-me_0078.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(175).jpg,m1(175).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0464.jpg,Tr-me_0464.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0240.jpg,Tr-me_0240.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0567.jpg,Tr-me_0567.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0887.jpg,Tr-me_0887.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0269.jpg,Tr-no_0269.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1022.jpg,Tr-me_1022.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1168.jpg,Tr-me_1168.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0483.jpg,Tr-me_0483.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(213).jpg,image(213).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image(92).jpg,image(92).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/m1(169).jpg,m1(169).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0688.jpg,Tr-me_0688.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(51).jpg,m1(51).jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0423.jpg,Tr-no_0423.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1146.jpg,Tr-me_1146.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0952.jpg,Tr-no_0952.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0021.jpg,Tr-me_0021.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1008.jpg,Tr-me_1008.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0078.jpg,Tr-me_0078.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(175).jpg,m1(175).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0464.jpg,Tr-me_0464.jpg,Train,Meningioma,1
 validation,data/archive/Val/Meningioma/images/Tr-me_1191.jpg,Tr-me_1191.jpg,Val,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0551.jpg,Tr-me_0551.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(182).jpg,m1(182).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0147.jpg,Tr-me_0147.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0545.jpg,Tr-me_0545.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(34).jpg,m1(34).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0551.jpg,Tr-me_0551.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(182).jpg,m1(182).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0147.jpg,Tr-me_0147.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0545.jpg,Tr-me_0545.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(34).jpg,m1(34).jpg,Train,Meningioma,1
 validation,data/archive/Val/Meningioma/images/Tr-me_1223.jpg,Tr-me_1223.jpg,Val,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0677.jpg,Tr-no_0677.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1158.jpg,Tr-me_1158.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(35).jpg,m1(35).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0038.jpg,Tr-me_0038.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0540.jpg,Tr-me_0540.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0439.jpg,Tr-me_0439.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1230.jpg,Tr-me_1230.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(57).jpg,image(57).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_1020.jpg,Tr-no_1020.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0677.jpg,Tr-no_0677.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1158.jpg,Tr-me_1158.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(35).jpg,m1(35).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0038.jpg,Tr-me_0038.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0540.jpg,Tr-me_0540.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0439.jpg,Tr-me_0439.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1230.jpg,Tr-me_1230.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(57).jpg,image(57).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_1020.jpg,Tr-no_1020.jpg,Train,No Tumor,0
 validation,data/archive/Val/No Tumor/images/Tr-no_0471.jpg,Tr-no_0471.jpg,Val,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0440.jpg,Tr-me_0440.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1530.jpg,Tr-no_1530.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0953.jpg,Tr-no_0953.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0071.jpg,Tr-no_0071.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0440.jpg,Tr-me_0440.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1530.jpg,Tr-no_1530.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0953.jpg,Tr-no_0953.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0071.jpg,Tr-no_0071.jpg,Train,No Tumor,0
 validation,data/archive/Val/No Tumor/images/image(209).jpg,image(209).jpg,Val,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1322.jpg,Tr-me_1322.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(146).jpg,image(146).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0202.jpg,Tr-me_0202.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1080.jpg,Tr-no_1080.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0095.jpg,Tr-me_0095.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1019.jpg,Tr-me_1019.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0648.jpg,Tr-me_0648.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0663.jpg,Tr-me_0663.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1524.jpg,Tr-no_1524.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image(67).jpg,image(67).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image(74).jpg,image(74).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0943.jpg,Tr-no_0943.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0145.jpg,Tr-me_0145.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1228.jpg,Tr-me_1228.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0822.jpg,Tr-me_0822.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0781.jpg,Tr-me_0781.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0555.jpg,Tr-me_0555.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(216).jpg,image(216).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0134.jpg,Tr-me_0134.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1242.jpg,Tr-me_1242.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1465.jpg,Tr-no_1465.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0381.jpg,Tr-me_0381.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0666.jpg,Tr-me_0666.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(182).jpg,image(182).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0178.jpg,Tr-me_0178.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(86).jpg,m1(86).jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0681.jpg,Tr-no_0681.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0530.jpg,Tr-me_0530.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0672.jpg,Tr-no_0672.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0045.jpg,Tr-me_0045.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0843.jpg,Tr-no_0843.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0100.jpg,Tr-no_0100.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0140.jpg,Tr-me_0140.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0312.jpg,Tr-no_0312.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0342.jpg,Tr-me_0342.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(202).jpg,m1(202).jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1470.jpg,Tr-no_1470.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0972.jpg,Tr-me_0972.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(118).jpg,image(118).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/m1(50).jpg,m1(50).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0063.jpg,Tr-me_0063.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1322.jpg,Tr-me_1322.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(146).jpg,image(146).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0202.jpg,Tr-me_0202.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1080.jpg,Tr-no_1080.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0095.jpg,Tr-me_0095.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1019.jpg,Tr-me_1019.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0648.jpg,Tr-me_0648.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0663.jpg,Tr-me_0663.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1524.jpg,Tr-no_1524.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image(67).jpg,image(67).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image(74).jpg,image(74).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0943.jpg,Tr-no_0943.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0145.jpg,Tr-me_0145.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1228.jpg,Tr-me_1228.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0822.jpg,Tr-me_0822.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0781.jpg,Tr-me_0781.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0555.jpg,Tr-me_0555.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(216).jpg,image(216).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0134.jpg,Tr-me_0134.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1242.jpg,Tr-me_1242.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1465.jpg,Tr-no_1465.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0381.jpg,Tr-me_0381.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0666.jpg,Tr-me_0666.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(182).jpg,image(182).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0178.jpg,Tr-me_0178.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(86).jpg,m1(86).jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0681.jpg,Tr-no_0681.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0530.jpg,Tr-me_0530.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0672.jpg,Tr-no_0672.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0045.jpg,Tr-me_0045.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0843.jpg,Tr-no_0843.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0100.jpg,Tr-no_0100.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0140.jpg,Tr-me_0140.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0312.jpg,Tr-no_0312.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0342.jpg,Tr-me_0342.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(202).jpg,m1(202).jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1470.jpg,Tr-no_1470.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0972.jpg,Tr-me_0972.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(118).jpg,image(118).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/m1(50).jpg,m1(50).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0063.jpg,Tr-me_0063.jpg,Train,Meningioma,1
 validation,data/archive/Val/No Tumor/images/image(14).jpg,image(14).jpg,Val,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_1114.jpg,Tr-no_1114.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image (43).jpg,image (43).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0528.jpg,Tr-no_0528.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0487.jpg,Tr-no_0487.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1012.jpg,Tr-me_1012.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image (47).jpg,image (47).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0707.jpg,Tr-me_0707.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1537.jpg,Tr-no_1537.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0184.jpg,Tr-me_0184.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(205).jpg,image(205).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1033.jpg,Tr-me_1033.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0222.jpg,Tr-no_0222.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0423.jpg,Tr-me_0423.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1163.jpg,Tr-me_1163.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(15).jpg,image(15).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0479.jpg,Tr-me_0479.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1221.jpg,Tr-me_1221.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1338.jpg,Tr-me_1338.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0441.jpg,Tr-me_0441.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0234.jpg,Tr-me_0234.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1114.jpg,Tr-no_1114.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image (43).jpg,image (43).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0528.jpg,Tr-no_0528.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0487.jpg,Tr-no_0487.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1012.jpg,Tr-me_1012.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image (47).jpg,image (47).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0707.jpg,Tr-me_0707.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1537.jpg,Tr-no_1537.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0184.jpg,Tr-me_0184.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(205).jpg,image(205).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1033.jpg,Tr-me_1033.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0222.jpg,Tr-no_0222.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0423.jpg,Tr-me_0423.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1163.jpg,Tr-me_1163.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(15).jpg,image(15).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0479.jpg,Tr-me_0479.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1221.jpg,Tr-me_1221.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1338.jpg,Tr-me_1338.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0441.jpg,Tr-me_0441.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0234.jpg,Tr-me_0234.jpg,Train,Meningioma,1
 validation,data/archive/Val/No Tumor/images/Tr-no_0399.jpg,Tr-no_0399.jpg,Val,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image (56).jpg,image (56).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0058.jpg,Tr-me_0058.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(95).jpg,image(95).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1085.jpg,Tr-me_1085.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0455.jpg,Tr-me_0455.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1144.jpg,Tr-me_1144.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(103).jpg,image(103).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0607.jpg,Tr-no_0607.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/image(119).jpg,image(119).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1174.jpg,Tr-me_1174.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0378.jpg,Tr-me_0378.jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0747.jpg,Tr-me_0747.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0140.jpg,Tr-no_0140.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1215.jpg,Tr-me_1215.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image (56).jpg,image (56).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0058.jpg,Tr-me_0058.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(95).jpg,image(95).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1085.jpg,Tr-me_1085.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0455.jpg,Tr-me_0455.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1144.jpg,Tr-me_1144.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(103).jpg,image(103).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0607.jpg,Tr-no_0607.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/image(119).jpg,image(119).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1174.jpg,Tr-me_1174.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0378.jpg,Tr-me_0378.jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_0747.jpg,Tr-me_0747.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0140.jpg,Tr-no_0140.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1215.jpg,Tr-me_1215.jpg,Train,Meningioma,1
 validation,data/archive/Val/Meningioma/images/m1(32).jpg,m1(32).jpg,Val,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_0875.jpg,Tr-me_0875.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1390.jpg,Tr-no_1390.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0593.jpg,Tr-me_0593.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0167.jpg,Tr-no_0167.jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0618.jpg,Tr-no_0618.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0875.jpg,Tr-me_0875.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1390.jpg,Tr-no_1390.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0593.jpg,Tr-me_0593.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0167.jpg,Tr-no_0167.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0618.jpg,Tr-no_0618.jpg,Train,No Tumor,0
 validation,data/archive/Val/Meningioma/images/Tr-me_1187.jpg,Tr-me_1187.jpg,Val,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1327.jpg,Tr-no_1327.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_0969.jpg,Tr-me_0969.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_0958.jpg,Tr-no_0958.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/Tr-me_1291.jpg,Tr-me_1291.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(117).jpg,image(117).jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/m1(94).jpg,m1(94).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/m1(112).jpg,m1(112).jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/image(78).jpg,image(78).jpg,Train,No Tumor,0
-validation,data/archive/Train/No Tumor/images/Tr-no_0204.jpg,Tr-no_0204.jpg,Train,No Tumor,0
-validation,data/archive/Train/Meningioma/images/m1(120).jpg,m1(120).jpg,Train,Meningioma,1
-validation,data/archive/Train/Meningioma/images/Tr-me_1086.jpg,Tr-me_1086.jpg,Train,Meningioma,1
-validation,data/archive/Train/No Tumor/images/Tr-no_1084.jpg,Tr-no_1084.jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_1327.jpg,Tr-no_1327.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_0969.jpg,Tr-me_0969.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_0958.jpg,Tr-no_0958.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/Tr-me_1291.jpg,Tr-me_1291.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(117).jpg,image(117).jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/m1(94).jpg,m1(94).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/m1(112).jpg,m1(112).jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/image(78).jpg,image(78).jpg,Train,No Tumor,0
+validation,data/archive/Val/No Tumor/images/Tr-no_0204.jpg,Tr-no_0204.jpg,Train,No Tumor,0
+validation,data/archive/Val/Meningioma/images/m1(120).jpg,m1(120).jpg,Train,Meningioma,1
+validation,data/archive/Val/Meningioma/images/Tr-me_1086.jpg,Tr-me_1086.jpg,Train,Meningioma,1
+validation,data/archive/Val/No Tumor/images/Tr-no_1084.jpg,Tr-no_1084.jpg,Train,No Tumor,0
 validation,data/archive/Val/Meningioma/images/Tr-me_0167.jpg,Tr-me_0167.jpg,Val,Meningioma,1
 test,data/archive/Test/No Tumor/images/image(166).jpg,image(166).jpg,Train,No Tumor,0
 test,data/archive/Test/No Tumor/images/image(218).jpg,image(218).jpg,Train,No Tumor,0
