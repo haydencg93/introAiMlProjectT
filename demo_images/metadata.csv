@@ -1,0 +1,11 @@
+file,true_label,label_name,source,case_id,nearest_training_phash_distance
+demo_images/case_01.jpg,1,Meningioma,https://doi.org/10.5281/zenodo.7047164,BVH Meningioma/155.bmp,18
+demo_images/case_02.jpg,1,Meningioma,https://doi.org/10.5281/zenodo.7047164,BVH Meningioma/25.bmp,20
+demo_images/case_03.jpg,1,Meningioma,https://doi.org/10.5281/zenodo.7047164,BVH Meningioma/m467.bmp,20
+demo_images/case_04.jpg,1,Meningioma,https://doi.org/10.5281/zenodo.7047164,BVH Meningioma/Mn439.bmp,16
+demo_images/case_05.jpg,1,Meningioma,https://doi.org/10.5281/zenodo.7047164,BVH Meningioma/MN3437.bmp,16
+demo_images/case_06.jpg,0,No Tumor,https://brain-development.org/ixi-dataset/,"IXI002-Guys-0828-T1.nii.gz, slice 150",12
+demo_images/case_07.jpg,0,No Tumor,https://brain-development.org/ixi-dataset/,"IXI012-HH-1211-T1.nii.gz, slice 174",14
+demo_images/case_08.jpg,0,No Tumor,https://brain-development.org/ixi-dataset/,"IXI016-Guys-0697-T1.nii.gz, slice 183",16
+demo_images/case_09.jpg,0,No Tumor,https://brain-development.org/ixi-dataset/,"IXI023-Guys-0699-T1.nii.gz, slice 150",12
+demo_images/case_10.jpg,0,No Tumor,https://brain-development.org/ixi-dataset/,"IXI035-IOP-0873-T1.nii.gz, slice 162",12
